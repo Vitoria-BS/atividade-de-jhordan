@@ -1,0 +1,16 @@
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+<script>
+    const a = prompt("Insira o valor do produto: ")
+    const b = prompt("Insira a forma de pagamento (1 para à vista(10% de desconto), 2 para parcelado(3X)): ")
+
+    if (b === "1") {
+        const valorComDesconto = parseFloat(a) * 0.9;
+        alert("O valor do produto à vista com desconto é: " + valorComDesconto + " reais");
+    } else if (b === "2") {
+        const parcelas = prompt("Em quantas parcelas deseja pagar(máx 3x)?");
+        const valorParcela = parseFloat(a) / parseInt(parcelas);
+        alert("O valor de cada parcela é: " + valorParcela + " reais");
+    } else {
+        alert("Forma de pagamento inválida.");
+    }
+</script>
